@@ -1,0 +1,8 @@
+Rank,Hybrid,Parent,vsEWOA_Fitness_pct,vsEWOA_Makespan_pct,vsEWOA_Cost_pct,vsEWOA_Energy_pct,vsEWOA_RU_pct,vsEWOA_ScenarioWins,vsEWOA_HolmP,vsEWOA_Verdict,vsParent_Fitness_pct,vsParent_ScenarioWins,vsParent_HolmP,vsParent_Verdict
+1,EWOAPSO,PSO,4.1244,18.0353,-8.1555,16.9810,16.3006,15,0.000000e+00,significantly better,1.1791,13,1.171651e-07,significantly better
+2,EWOADE,DE,2.1643,17.3979,-13.0184,16.2152,11.8491,13,8.353318e-13,significantly better,0.9649,11,5.404600e-06,significantly better
+3,EWOAGA,GA,1.9849,8.6353,-3.6910,8.0529,6.9098,14,1.020939e-10,significantly better,-0.7629,5,4.636839e-03,significantly worse
+4,EWOASA,SA,1.1935,4.4888,-2.1742,4.3225,3.3611,13,8.497216e-05,significantly better,4.2349,10,1.776161e-10,significantly better
+5,EWOAACO,ACO,0.9693,6.7568,-4.6104,6.2386,4.2580,11,1.123857e-02,significantly better,5.6765,15,0.000000e+00,significantly better
+6,EWOAABC,ABC,0.4356,4.4767,-3.9465,4.1873,2.0786,10,5.680398e-01,no significant difference,8.9230,15,0.000000e+00,significantly better
+7,EWOAHHO,HHO,-0.1522,1.9618,-2.4234,1.6826,-0.0417,5,5.680398e-01,no significant difference,2.6295,15,1.110223e-15,significantly better
